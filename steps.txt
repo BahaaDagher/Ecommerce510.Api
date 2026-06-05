@@ -1,0 +1,45 @@
+video (1)
+- intro 
+- make Api project with .net 8 
+- make Api project with .net 10 
+- download scalar and map it 
+- launch settings ( "launchBrowser": true , "launchUrl": "scalar" )
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+video (2) 
+- packages 
+- models with namespaces 
+- data access with its namespace 
+- global usings 
+- appsettings (connection string + stripe => secret key )
+- program.cs => (register ApplicationDbcontext )  
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+video (3)
+- Repositories
+- Utilities 
+- make appConfiguration with RegisterConfig()
+- program.cs
+--------------------------------------------------------------------------------
+---------------------------------- ----------------------------------------------
+video (4)
+- make area  
+- start with identity
+- register 
+- create folder called DTOs instead of Model.Views inside it (Request and Response folders)
+- create RegisterRequest go 
+- status code 
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+video (5)
+- replace every View by status code 
+- change the route name of Register 
+- talk about [ApiController] then switch to Postman
+  
+
+
+
+
+
+
+

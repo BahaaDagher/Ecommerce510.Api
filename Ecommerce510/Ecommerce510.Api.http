@@ -1,0 +1,10 @@
+@Ecommerce510_HostAddress = http://localhost:5184
+
+GET {{Ecommerce510_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+GET {{Ecommerce510_HostAddress}}/weatherforecast/3
+Accept: application/json
+
+###
